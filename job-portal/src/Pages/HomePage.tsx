@@ -1,6 +1,10 @@
 import Header from "../Header/Header";
 
 const HomePage = () => {
-  return <Header />;
+  return (
+    <div className="min-h-screen bg-mine-shaft-100">
+      <Header />
+    </div>
+  );
 };
 export default HomePage;
