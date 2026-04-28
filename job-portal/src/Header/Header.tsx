@@ -11,7 +11,7 @@ const Header = () => {
         <div className="text-3xl font-semibold">Job Portal</div>
       </div>
       <div className="flex gap-4 items-center">
-        <a href="">Find Job</a>
+        <a href="">Find Jobs</a>
         <a href="">Find Talent</a>
         <a href="">Upload Jobs</a>
         <a href="">About Us</a>
